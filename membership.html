@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership | STRAWHAT Luxury Fitness Club</title>
+  <meta name="description" content="Explore Essential, Black Card, and Executive membership tiers at STRAWHAT Luxury Fitness Club. Save 15% with annual billing." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="brand">STRAW<span>HAT</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="">About</a>
+      <a href="membership.html" class="active">Membership</a>
+      <a href="index.html#tour">Private Tour</a>
+    </nav>
+    <a href="index.html#tour" class="btn btn-gold nav-cta">Book a Tour</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <section class="page-hero">
+    <span class="eyebrow">Private Tiers</span>
+    <h1>Membership Options</h1>
+    <p>Choose the access level that matches your training schedule. Switch to annual billing to save 15%.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="billing-toggle">
+        <span>Monthly</span>
+        <div class="toggle-switch" id="billingToggle" role="button" aria-label="Toggle annual billing">
+          <div class="toggle-knob"></div>
+        </div>
+        <span>Annual <span class="save-badge">Save 15%</span></span>
+      </div>
+
+      <div class="grid-3">
+        <div class="pricing-card">
+          <h3 class="tier-name">Essential</h3>
+          <p class="tier-desc">Full floor access for dedicated solo lifters.</p>
+          <div class="tier-price" data-monthly="4500">₹4,500</div>
+          <span class="tier-period">per month, billed monthly</span>
+          <ul class="tier-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited strength &amp; cardio floor</li>
+            <li><i class="fa-solid fa-check"></i> Private locker room &amp; showers</li>
+            <li><i class="fa-solid fa-check"></i> Onboarding movement screen</li>
+            <li><i class="fa-solid fa-check"></i> Complimentary filtered hydration</li>
+          </ul>
+          <a href="index.html#tour" class="btn btn-outline" style="width:100%;">Apply for Essential</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="eyebrow" style="margin-bottom:10px;">Most Popular</span>
+          <h3 class="tier-name">Black Card</h3>
+          <p class="tier-desc">Complete training, recovery, and guest privileges.</p>
+          <div class="tier-price" data-monthly="7500">₹7,500</div>
+          <span class="tier-period">per month, billed monthly</span>
+          <ul class="tier-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Essential</li>
+            <li><i class="fa-solid fa-check"></i> Infrared sauna &amp; cold plunge access</li>
+            <li><i class="fa-solid fa-check"></i> 2 monthly 1-on-1 coaching sessions</li>
+            <li><i class="fa-solid fa-check"></i> 2 guest passes per month</li>
+            <li><i class="fa-solid fa-check"></i> Priority class &amp; workshop booking</li>
+          </ul>
+          <a href="index.html#tour" class="btn btn-gold" style="width:100%;">Apply for Black Card</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3 class="tier-name">Executive</h3>
+          <p class="tier-desc">Concierge-level access and personal programming.</p>
+          <div class="tier-price" data-monthly="12500">₹12,500</div>
+          <span class="tier-period">per month, billed monthly</span>
+          <ul class="tier-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Black Card</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated personal locker &amp; laundry</li>
+            <li><i class="fa-solid fa-check"></i> 6 monthly 1-on-1 training sessions</li>
+            <li><i class="fa-solid fa-check"></i> Custom nutrition &amp; recovery plan</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited guest passes (with member)</li>
+          </ul>
+          <a href="index.html#tour" class="btn btn-outline" style="width:100%;">Apply for Executive</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">STRAW<span>HAT</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="membership.html">Membership</a>
+      <a href="index.html#tour">Book a Private Tour</a>
+    </div>
+    <p class="footer-copy">© 2026 STRAWHAT Luxury Fitness Club. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
